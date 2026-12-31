@@ -207,3 +207,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initAboutImageAnimation();
   initRecipeShareButtons();
 });
+
+document.getElementById("current-year").textContent = new Date().getFullYear();
